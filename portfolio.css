@@ -1,0 +1,282 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  background-color: black;
+  color: white;
+  font-family: roboto, sans-serif;
+  width: 100vw;
+  max-width: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+.cabecalho {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+  border-bottom: 1px solid #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: black;
+}
+
+.cabecalho > a {
+  text-decoration: none;
+  color: white;
+}
+
+.container-principal {
+  scroll-margin-top: 40px;
+}
+
+.sobre-mim {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 30px 30px;
+}
+
+.img-container-principal {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.sobre-mim-texto {
+  padding: 50px 0;
+  font-size: 14px;
+  align-items: center;
+  margin: 0 0 10px 0;
+}
+
+.container-projetos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 10px 0;
+  margin: 10px 0;
+}
+
+.carrossel-trilho {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 15px;
+  padding: 0 60px;
+  justify-content: flex-start;
+  margin: 10px 0;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  width: 100%;
+}
+
+.carrossel-trilho::-webkit-scrollbar {
+  display: none;
+}
+
+.card-projeto {
+  width: 280px;
+  height: auto;
+  flex-shrink: 0;
+  scroll-snap-align: center;
+  background-color: rgb(30, 30, 30);
+  border-radius: 10px;
+  padding: 10px 0;
+  margin: 0 30px;
+}
+
+.img-card-projeto {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.button-projeto {
+  margin: 20px 0;
+  height: 35px;
+  width: 100px;
+  background-color: black;
+  border: 1px solid white;
+  color: white;
+  border-radius: 20px;
+}
+
+.container-tecnologias {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px 0;
+  margin: 20px 0;
+}
+
+.container-cards-tecnologia {
+  display: flex;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 20px;
+  padding: 0 10px;
+  justify-content: flex-start;
+  margin: 10px 50px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  width: 100%;
+}
+
+.container-cards-tecnologia::-webkit-scrollbar {
+  display: none;
+}
+
+.container-cards-tecnologia {
+  -webkit-overflow-scrolling: touch;
+}
+
+.cards-tecnologia {
+  width: 180px;
+  height: 180px;
+  background-color: rgb(30, 30, 30);
+  flex-shrink: 0;
+  scroll-snap-align: center;
+  border-radius: 20px;
+  overflow: hidden;
+  color: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  gap: 10px;
+}
+
+.img-cards-tecnologia {
+  max-width: 40px;
+  max-height: 40px;
+
+  padding: 40px;
+}
+
+.footer {
+  background-color: rgb(30, 30, 30);
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  font-size: 13px;
+  padding: 5px;
+}
+
+@media (min-width: 768px) {
+  .container-projetos .carrossel-trilho {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    overflow-x: visible;
+    padding: 0;
+  }
+
+  .container-projetos .card-projeto {
+    flex: 0 1 230px;
+    width: 230px;
+    flex-shrink: 0;
+    margin: 0;
+  }
+
+  .img-card-projeto {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cabecalho {
+    justify-content: flex-start;
+    gap: 30px;
+  }
+
+  .tudo-do-site {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+  }
+
+  .sobre-mim {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin: 50px 0 110px 0;
+  }
+
+  .img-container-principal {
+    margin: 10px;
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+  }
+
+  .sobre-mim-texto {
+    text-align: justify;
+    padding: 40px;
+    font-size: 20px;
+  }
+
+  .carrossel-trilho {
+    display: flex ;
+    gap: 40px !important;
+  }
+
+  .card-projeto {
+    width: 800px !important;
+    height: auto !important;
+  }
+
+  .container-tecnologias {
+    display: flex !important;
+    flex-direction: column;
+    gap: 40px;
+
+  }
+
+.container-cards-tecnologia {
+    display: grid !important;
+    /* Isso cria 4 colunas iguais */
+    grid-template-columns: repeat(4, 1fr) !important; 
+    gap: 30px !important; 
+    justify-items: center;
+    max-width: 1000px;
+    margin: 0 auto !important;
+}
+
+/* O card individual que você chamou de .cards-tecnologia na linha 73 */
+.cards-tecnologia {
+    width: 100% !important;
+    max-width: 150px; /* Reduzi um pouco para caberem 4 na linha sem aperto */
+    background-color: rgb(30, 30, 30);
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+}
